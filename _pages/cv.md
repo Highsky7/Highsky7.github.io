@@ -18,9 +18,11 @@ redirect_from:
 
 **TDSR-VLA: Transition-aware Denoising Sequence Representations for Vision-Language-Action**
 
-- **Co-first author**
-- **ECCV 2026 · Poster** — accepted for a poster presentation; participating in the poster session
-- [Code](https://github.com/mintlabkorea/TDSR-VLA)
+Dongwoo Kim\*, Keunho Song\*, **Seungmin Lee\***, Hwanhee Ju, Eun Sang Cha, Daekyum Kim (*Equal contribution / co-first authors*)
+
+- **European Conference on Computer Vision (ECCV), 2026**, vol. 17070, pp. 508–526 · **Poster**
+- **Research focus:** Reuses transition-aware denoising representations from a diffusion-based visual planner to condition a flow-matching action expert for robotic manipulation.
+- [Project page](https://mintlab.korea.ac.kr/TDSR-VLA/index.html) · [Paper](https://mintlab.korea.ac.kr/TDSR-VLA/paper/TDSR-VLA.pdf) · [Code](https://github.com/mintlabkorea/TDSR-VLA) · [DOI](https://doi.org/10.1007/978-3-032-37013-6_27)
 
 ---
 
@@ -31,15 +33,25 @@ MINT LAB, Korea University, Seoul &nbsp;·&nbsp; *Current*
 
 Joined MINT LAB as an Undergraduate Research Intern in November 2025; now enrolled in the integrated M.S.–Ph.D. program.
 
-- Designed VLA (Vision-Language-Action) training and data preprocessing pipelines for tabletop manipulation tasks
+- Designed and implemented training scripts and data preprocessing pipelines tailored to the lab's Vision-Language-Action (VLA) model architecture
 - Built real-time visualization tools to monitor and evaluate LeRobot policy performance on LIBERO simulation benchmarks
-- Implemented distributed inference architecture using ZeroMQ to enable multi-node robotic control
+- Created a gravity compensation controller node with data recording option using the Pinocchio library on OpenArm v0.3 hardware
+- Built a data collection pipeline for VLA model training, recording teleoperated demonstrations into the LeRobot dataset format with synchronized image observations, joint states, and action labels
+- Implemented distributed inference architecture using ZeroMQ to enable server-side inference on remote GPU clusters and closed-loop robotic control
+- Developed AnchorMix-VLA, a recurrent vision-language-action model using gated anchor mixing, and evaluated it on LIBERO manipulation tasks
 
 ---
 
 ## Project Experiences
 
 *(Prioritized by relevance and key achievements)*
+
+**Korean ARPA-H Frailty Zero Project | Multimodal Frailty Assessment**
+Medical Imaging and Research Data Management &nbsp;·&nbsp; *Mar 2026 – Present*
+
+- Preprocessed five public medical imaging datasets and fine-tuned MedSigLIP with LoRA
+- Improved mean kNN macro-F1 from 0.648 to 0.729 across eight medical imaging datasets
+- Catalogued 38 public datasets across six categories and tracked data deliveries from partner sites
 
 **The 2025 Army Chief of Staff Cup National Defense Robot Competition**
 Software Team Lead &nbsp;·&nbsp; *Jul 2025 – Sep 2025*
@@ -129,6 +141,7 @@ See [Portfolio](/portfolio/) for detailed descriptions for some projects below.
 
 | Project | Role | Technologies |
 |---------|------|--------------|
+| Korean ARPA-H Frailty Zero Project (Multimodal Frailty Assessment) | Medical Imaging &amp; Research Data Management | PyTorch, MedSigLIP, LoRA, Python |
 | [DolbotX — National Defense Robot](https://github.com/Highsky7/DolbotX) | Software Team Lead | YOLOv8, ONNX, ROS2, Python |
 | Capstone: Speech Recognition System | Speech Recognition Developer | Whisper, Python |
 | [YOLOTL — EV Autonomous Driving](https://github.com/Highsky7/YOLOTL) | Team Lead, Perception | PyTorch, ROS1, Lane Segmentation |

@@ -11,7 +11,7 @@ I am an **integrated M.S.–Ph.D. student** at [MINT LAB](https://mintlab.korea.
 
 I received my **B.S. in Mechanical Engineering** from [Konkuk University](https://www.konkuk.ac.kr) in August 2026. I ranked in the **top 9.1%** of my class and received the Dean's List award in 2025 (GPA: 3.59/4.50; Major GPA: 3.69/4.50).
 
-I am a **co-first author of TDSR-VLA**, accepted to **ECCV 2026** for a **poster presentation**, and will participate in the poster session.
+I am a **co-first author of TDSR-VLA**, published at **ECCV 2026** (vol. 17070, pp. 508–526, **Poster**).
 
 ---
 
@@ -39,9 +39,11 @@ I am a **co-first author of TDSR-VLA**, accepted to **ECCV 2026** for a **poster
 
 **TDSR-VLA: Transition-aware Denoising Sequence Representations for Vision-Language-Action**
 
-- **Co-first author**
-- **ECCV 2026 · Poster** — accepted for a poster presentation; participating in the poster session
-- [Code](https://github.com/mintlabkorea/TDSR-VLA)
+Dongwoo Kim\*, Keunho Song\*, **Seungmin Lee\***, Hwanhee Ju, Eun Sang Cha, Daekyum Kim (*Equal contribution / co-first authors*)
+
+- **European Conference on Computer Vision (ECCV), 2026**, vol. 17070, pp. 508–526 · **Poster**
+- **Research focus:** Reuses transition-aware denoising representations from a diffusion-based visual planner to condition a flow-matching action expert for robotic manipulation.
+- [Project page](https://mintlab.korea.ac.kr/TDSR-VLA/index.html) · [Paper](https://mintlab.korea.ac.kr/TDSR-VLA/paper/TDSR-VLA.pdf) · [Code](https://github.com/mintlabkorea/TDSR-VLA) · [DOI](https://doi.org/10.1007/978-3-032-37013-6_27)
 
 ---
 
@@ -51,9 +53,17 @@ I am a **co-first author of TDSR-VLA**, accepted to **ECCV 2026** for a **poster
 
 I joined MINT LAB as an Undergraduate Research Intern in November 2025 and am now an integrated M.S.–Ph.D. student.
 
-- Designing VLA training and data preprocessing pipelines for robotic manipulation tasks
+- Designing and implementing training scripts and data preprocessing pipelines for the lab's Vision-Language-Action (VLA) model architecture
 - Developing real-time visualization tools for evaluating LeRobot policies on LIBERO benchmarks
-- Implementing distributed inference architecture using ZeroMQ for multi-node robot control
+- Created a gravity compensation controller node with data recording using Pinocchio on OpenArm v0.3 hardware, and built a teleoperated LeRobot data collection pipeline
+- Implementing distributed inference architecture using ZeroMQ for remote GPU server inference and closed-loop robot control
+- Developing AnchorMix-VLA, a recurrent vision-language-action model using gated anchor mixing, evaluated on LIBERO manipulation tasks
+
+**Korean ARPA-H Frailty Zero Project | Multimodal Frailty Assessment** — Medical Imaging and Research Data Management *(Mar 2026 – Present)*
+
+- Preprocessed five public medical imaging datasets and fine-tuned MedSigLIP with LoRA
+- Improved mean kNN macro-F1 from 0.648 to 0.729 across eight medical imaging datasets
+- Catalogued 38 public datasets across six categories and tracked data deliveries from partner sites
 
 **Autonomous Driving Team Lead** — 4th Int'l EV Autonomous Driving Competition & aMAP Innovator Championship *(Jan 2025 – Sep 2025)*
 
